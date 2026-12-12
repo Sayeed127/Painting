@@ -1,0 +1,83 @@
+{
+  "version": 1,
+  "text": {
+    "pageTitle": "Zestwell — Citrus Season",
+    "logo": "Zestwell",
+    "navIndex": "Index",
+    "navShop": "Shop",
+    "navExtra": [
+      { "label": "Info", "url": "#" },
+      { "label": "Auctions", "url": "#" },
+      { "label": "Help", "url": "#" }
+    ],
+    "search": "Search…",
+    "currency": "USD",
+    "currencySymbol": "$",
+    "kicker": "You are walking past",
+    "headline1": "CITRUS",
+    "headline2": "SEASON",
+    "enter": "Enter the collection →",
+    "hintWalk1": "Scroll or drag to walk round",
+    "hintWalk2": "Click a painting to look closer",
+    "hintFocus1": "Click the painting to open it",
+    "hintFocus2": "Esc or click away to step back",
+    "toggleGallery": "Gallery",
+    "toggleList": "List",
+    "pill": "Open the print",
+    "listTitle": "Citrus Season — All prints",
+    "collectionTitle": "Get the collection",
+    "tax": "Prices include VAT. Shipping calculated at checkout.",
+    "viewInRoom": "View in room",
+    "addToBag": "Add to bag",
+    "bagTitle": "Your bag",
+    "bagEmpty": "Your bag is empty",
+    "subtotal": "Subtotal",
+    "checkout": "Checkout →"
+  },
+  "colors": {
+    "wall": "#FFF9EC",
+    "page": "#FFF9EF",
+    "ink": "#3A3550",
+    "chipOn": "#FCEB93",
+    "drawer": "#F9E3DF",
+    "band": "#FBF3E4",
+    "mat": "#F6EAD8",
+    "frame": "#D3AA72",
+    "button": "#3A3550",
+    "buttonText": "#FFFFFF"
+  },
+  "sizes": {
+    "headline": 170,
+    "pageTitle": 46,
+    "bodyText": 14.5,
+    "cardWidth": 168,
+    "printWidth": 1.36
+  },
+  "prints": [
+    { "title": "Lemons on Gingham", "artist": "Tova Lindqvist", "year": 2024, "price": 60, "description": "A sunny tabletop of lemons, a striped jug and blue gingham, painted in flat gouache tones. Printed on archival paper with a soft matte finish.", "image": "", "sample": 0 },
+    { "title": "Oranges & Stripe", "artist": "Elise Marten", "year": 2024, "price": 60, "description": "A striped bowl heaped with oranges on a candy-stripe cloth, painted in flat gouache tones. Printed on archival paper with a soft matte finish.", "image": "", "sample": 1 },
+    { "title": "Pink Blooms", "artist": "Soren Vale", "year": 2023, "price": 55, "description": "Pink garden flowers in a cobalt striped jug against warm yellow, painted in flat gouache tones. Printed on archival paper with a soft matte finish.", "image": "", "sample": 2 },
+    { "title": "Citrus Jug", "artist": "Nora Feldt", "year": 2024, "price": 60, "description": "Leafy lemon branches in a striped jug on a sunlit table, painted in flat gouache tones. Printed on archival paper with a soft matte finish.", "image": "", "sample": 3 },
+    { "title": "Teacup & Lemon", "artist": "Ada Kerrow", "year": 2023, "price": 50, "description": "A blue-patterned teacup with a slice of lemon, all morning light, painted in flat gouache tones. Printed on archival paper with a soft matte finish.", "image": "", "sample": 4 },
+    { "title": "Blood Orange Bowl", "artist": "Pim Halden", "year": 2024, "price": 60, "description": "Halved blood oranges glowing in a white bowl on deep blue, painted in flat gouache tones. Printed on archival paper with a soft matte finish.", "image": "", "sample": 5 },
+    { "title": "Lemon Tree, Window", "artist": "Ines Morrow", "year": 2022, "price": 65, "description": "A potted lemon tree by an open window on a gingham table, painted in flat gouache tones. Printed on archival paper with a soft matte finish.", "image": "", "sample": 6 },
+    { "title": "Grapefruit Halves", "artist": "Juno Basset", "year": 2024, "price": 55, "description": "Pink grapefruit halves on a hand-painted checked plate, painted in flat gouache tones. Printed on archival paper with a soft matte finish.", "image": "", "sample": 7 },
+    { "title": "Daisies in Stripes", "artist": "Wren Calloway", "year": 2023, "price": 55, "description": "White daisies in a tall striped pitcher against blush pink, painted in flat gouache tones. Printed on archival paper with a soft matte finish.", "image": "", "sample": 8 }
+  ],
+  "options": {
+    "paper": { "label": "Paper", "values": ["Art Paper", "Fine Art Paper", "Recycled Paper"] },
+    "size": { "label": "Size", "values": [
+      { "name": "11.7 × 16.5\" (A3)", "extra": 0 },
+      { "name": "16.5 × 23.4\" (A2)", "extra": 0 },
+      { "name": "23.4 × 33.1\" (A1)", "extra": 0 },
+      { "name": "33.1 × 46.8\" (A0)", "extra": 0 }
+    ] },
+    "signature": { "label": "Signature", "values": ["Unsigned", "Signed and Numbered"] },
+    "frame": { "label": "Frame", "values": ["Unframed", "Classic Frame", "Framed Canvas"] }
+  },
+  "accordion": [
+    { "title": "Paper & Sizes", "body": "Art Paper is a smooth 200 gsm matte stock. Fine Art Paper is a 310 gsm cotton rag with a soft texture. Recycled Paper is 100% post-consumer fibre." },
+    { "title": "Delivery Info", "body": "Prints are made to order and ship rolled in a tube within 3–5 working days. Framed pieces ship flat within 7–10 working days." },
+    { "title": "Returns Policy", "body": "Unframed prints can be returned within 30 days in their original tube. Signed editions are final sale." }
+  ]
+}
